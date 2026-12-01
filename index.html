@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jelajah Nusantara – Paket Wisata Seluruh Indonesia</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Nunito:wght@400;700&display=swap">
+<style>
+:root{--bg:#FFF9EC;--ink:#1F2150;--card:#fff;--sun:#FFC93C;--coral:#FF5D5D;--sea:#1FB5A8;--sky:#6C8CFF;--muted:#5b5d86;--line:#1F2150;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#171838;--ink:#FFF9EC;--card:#23255a;--muted:#c4c6ee;--line:#FFF9EC;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#171838;--ink:#FFF9EC;--card:#23255a;--muted:#c4c6ee;--line:#FFF9EC;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.6 Nunito,system-ui,sans-serif}
+h1,h2,h3{font-family:Fredoka,"Trebuchet MS",sans-serif;line-height:1.1;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+.logo{font:700 1.4rem Fredoka,sans-serif;text-decoration:none}
+.btn{display:inline-block;background:var(--coral);color:#fff;font:700 1rem Nunito,sans-serif;padding:12px 22px;border-radius:999px;border:3px solid var(--line);text-decoration:none;box-shadow:4px 4px 0 var(--line);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--line)}
+.btn.sea{background:var(--sea);color:#10123a}
+.hero{padding:30px 0 60px}
+.hero h1{font-size:clamp(2.6rem,8vw,5.4rem);font-weight:700;max-width:12ch}
+.hero h1 span{display:inline-block;padding:0 .15em;border-radius:.25em}
+.hero h1 .a{background:var(--sun);color:#1F2150;transform:rotate(-2deg)}
+.hero h1 .b{background:var(--sea);color:#10123a;transform:rotate(1.5deg)}
+.hero p{max-width:46ch;color:var(--muted);font-size:1.2rem;margin:22px 0 28px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+.chip{border:3px solid var(--line);border-radius:999px;padding:6px 16px;font-weight:700;background:var(--card)}
+.chip:nth-child(4n+1){background:var(--sun);color:#1F2150}.chip:nth-child(4n+2){background:var(--coral);color:#fff}
+.chip:nth-child(4n+3){background:var(--sea);color:#10123a}.chip:nth-child(4n){background:var(--sky);color:#10123a}
+section{padding:56px 0}
+h2{font-size:clamp(1.9rem,5vw,2.8rem);margin-bottom:8px}
+.sub{color:var(--muted);margin:0 0 28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:22px}
+.pkg{background:var(--card);border:3px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;box-shadow:6px 6px 0 var(--line)}
+.pkg .top{height:130px;display:flex;align-items:center;justify-content:center;font-size:3.4rem}
+.pkg .body{padding:18px 20px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.pkg h3{font-size:1.4rem}
+.pkg p{margin:0;color:var(--muted);font-size:.98rem}
+.dur{font-weight:700;font-size:.9rem}
+.price{margin-top:auto;padding-top:10px;font:700 1.35rem Fredoka,sans-serif}
+.price small{font:400 .85rem Nunito,sans-serif;color:var(--muted)}
+.pkg .btn{text-align:center;margin-top:8px}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
+.tile{aspect-ratio:1;border:3px solid var(--line);border-radius:20px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:2.6rem;color:#1F2150;font-weight:700;text-align:center}
+.tile span{font:700 .95rem Nunito,sans-serif;margin-top:4px}
+.tile:nth-child(odd){transform:rotate(-1.5deg)}.tile:nth-child(even){transform:rotate(1.5deg)}
+.tests{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+blockquote{margin:0;background:var(--card);border:3px solid var(--line);border-radius:22px;padding:22px}
+blockquote p{margin:0 0 14px}
+blockquote footer{font-weight:700;padding:0}
+blockquote footer small{display:block;font-weight:400;color:var(--muted)}
+.cta{background:var(--sun);color:#1F2150;border:3px solid var(--line);border-radius:28px;padding:44px 28px;text-align:center;margin:20px 0 50px}
+.cta p{max-width:42ch;margin:12px auto 24px}
+.cta .btn{background:#1F2150;color:#fff;border-color:#1F2150;box-shadow:4px 4px 0 var(--coral)}
+footer.site{text-align:center;color:var(--muted);padding:10px 0 40px;font-size:.95rem}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a class="logo" href="#top">🧭 Jelajah Nusantara</a>
+  <a class="btn" href="#paket">Lihat paket</a>
+</header>
+
+<main id="top">
+<div class="hero">
+  <h1>Liburan <span class="a">seru</span> keliling <span class="b">Indonesia</span></h1>
+  <p>Dari pantai Bali sampai laut Raja Ampat. Kami urus transportasi, penginapan, dan pemandu. Kamu tinggal pilih tujuan dan berangkat.</p>
+  <a class="btn" href="#paket">Pilih paket wisata</a>
+  <div class="chips" aria-label="Tujuan populer">
+    <span class="chip">Bali</span><span class="chip">Bromo</span><span class="chip">Labuan Bajo</span><span class="chip">Raja Ampat</span><span class="chip">Yogyakarta</span><span class="chip">Lombok</span>
+  </div>
+</div>
+
+<section id="paket">
+  <h2>Paket wisata</h2>
+  <p class="sub">Harga per orang, minimal 2 peserta. Sudah termasuk penginapan, transportasi lokal, dan pemandu.</p>
+  <div class="grid" id="pkgs"></div>
+</section>
+
+<section id="galeri">
+  <h2>Galeri perjalanan</h2>
+  <p class="sub">Momen dari tur terakhir kami.</p>
+  <div class="gal" id="gal"></div>
+</section>
+
+<section id="testimoni">
+  <h2>Kata mereka</h2>
+  <p class="sub">Cerita dari peserta tur kami.</p>
+  <div class="tests">
+    <blockquote><p>“Itinerary Labuan Bajo-nya rapi, pemandunya sabar. Anak-anak senang banget lihat komodo.”</p><footer>Rina Sari<small>Jakarta, tur Labuan Bajo</small></footer></blockquote>
+    <blockquote><p>“Bangun jam 2 pagi untuk sunrise Bromo, dan ternyata worth it. Semua sudah diatur dari awal.”</p><footer>Dimas Prakoso<small>Surabaya, tur Bromo-Ijen</small></footer></blockquote>
+    <blockquote><p>“Admin cepat membalas di WhatsApp, harga jelas, tidak ada biaya tambahan di akhir.”</p><footer>Maya Putri<small>Bandung, tur Bali</small></footer></blockquote>
+  </div>
+</section>
+
+<div class="cta">
+  <h2>Belum tahu mau ke mana?</h2>
+  <p>Ceritakan budget dan tanggal liburanmu. Kami bantu susun rencananya, gratis.</p>
+  <a class="btn" id="waMain" href="#">Chat kami di WhatsApp</a>
+</div>
+</main>
+<footer class="site">© 2026 Jelajah Nusantara. Hubungi kami di WhatsApp untuk pemesanan.</footer>
+</div>
+
+<script>
+var WA="6281234567890"; /* ganti dengan nomor WhatsApp bisnis */
+function wa(t){return "https://wa.me/"+WA+"?text="+encodeURIComponent(t)}
+var P=[
+["🏝️","Pesona Bali","4 hari 3 malam","Pantai Kuta, Ubud, Tanah Lot, dan sunset di Uluwatu.","Rp 3.250.000","#FFC93C"],
+["🌋","Bromo & Ijen","3 hari 2 malam","Sunrise Bromo dan api biru Kawah Ijen dari Malang.","Rp 1.850.000","#FF8A80"],
+["🐉","Labuan Bajo","4 hari 3 malam","Berlayar ke Pulau Komodo, Pink Beach, dan Padar.","Rp 5.900.000","#7FE0D6"],
+["🐠","Raja Ampat","5 hari 4 malam","Snorkeling di surga bawah laut dan island hopping.","Rp 9.800.000","#9DB3FF"],
+["🏯","Jogja Klasik","3 hari 2 malam","Borobudur, Prambanan, Malioboro, dan kuliner khas.","Rp 1.650.000","#FFD98A"],
+["🐢","Lombok & Gili","4 hari 3 malam","Tiga Gili, Pantai Pink, dan air terjun Sendang Gile.","Rp 3.100.000","#A8F0C6"]];
+var g=document.getElementById("pkgs");
+P.forEach(function(p){
+  g.insertAdjacentHTML("beforeend",'<article class="pkg"><div class="top" style="background:'+p[5]+'">'+p[0]+'</div><div class="body"><span class="dur">'+p[2]+'</span><h3>'+p[1]+'</h3><p>'+p[3]+'</p><div class="price">'+p[4]+' <small>/ orang</small></div><a class="btn sea" href="'+wa("Halo, saya tertarik dengan paket "+p[1]+" ("+p[2]+"). Masih tersedia?")+'" target="_blank" rel="noopener">Pesan via WhatsApp</a></div></article>');
+});
+var cols=["#FFC93C","#FF8A80","#7FE0D6","#9DB3FF","#FFD98A","#A8F0C6","#FFB3D1","#C9B6FF"];
+var gl=[["🌅","Sunrise Bromo"],["🤿","Snorkeling"],["⛵","Phinisi"],["🛕","Ubud"],["🏖️","Gili Trawangan"],["🦎","Komodo"],["🏔️","Ijen"],["📸","Foto bareng"]];
+var gg=document.getElementById("gal");
+gl.forEach(function(x,i){gg.insertAdjacentHTML("beforeend",'<div class="tile" style="background:'+cols[i]+'" role="img" aria-label="'+x[1]+'">'+x[0]+'<span>'+x[1]+'</span></div>')});
+document.getElementById("waMain").href=wa("Halo, saya ingin konsultasi paket wisata.");
+document.getElementById("waMain").target="_blank";
+</script>
+</body>
+</html>
